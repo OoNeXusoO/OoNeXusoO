@@ -1,16 +1,60 @@
-## Hi there 👋
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge)
 
-<!--
-**OoNeXusoO/OoNeXusoO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Michał 👋
 
-Here are some ideas to get you started:
+🎓 IT Student  
+🔐 Aspiring Penetration Tester  
+🐍 Python | Linux | Networking  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+I'm an IT student focused on building a strong foundation in Cybersecurity,
+with a long-term goal of becoming a professional Penetration Tester.
+
+I focus on understanding how systems work at a low level — networking,
+operating systems, and application behavior — before approaching them from
+an offensive security perspective.
+
+Currently I am:
+- Developing security-related tools in Python
+- Strengthening networking fundamentals (TCP/IP, ports, protocols)
+- Improving Linux and command-line proficiency
+- Practicing security concepts in controlled lab environments
+
+---
+
+## 🛠 Current Project
+
+### 🔎 Python Port Scanner
+
+A custom-built port scanner created to understand:
+
+- TCP socket communication
+- Port states and service exposure
+- Multithreaded scanning
+- Basic reconnaissance techniques
+
+This project is part of my journey toward understanding real-world
+network enumeration techniques used in penetration testing.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced networking concepts
+- Linux internals & Bash scripting
+- Web application vulnerabilities (OWASP Top 10)
+- Exploitation fundamentals
+- Secure coding principles
+
+---
+
+## 🎯 Career Objective
+
+Penetration Tester  
+Offensive Security Specialist  
+Red Team Operator
